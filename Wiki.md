@@ -4,5 +4,6 @@ This document is my story bible, which means that there are heavy **SPOILERS** i
 
 ## Categories
 * [People](people)
-* Places
-* Events
+* [Places](places)
+* [Events](events)
+* [Powers](powers)
