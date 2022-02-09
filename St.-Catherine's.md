@@ -1,1 +1,3 @@
 Although the name frequently changes in the text, the institute is actually St. Catherine's. [Saint Catherine](https://www.catholic.org/saints/saint.php?saint_id=111) was a woman who remained humble (taking on the shit jobs in the monastery even when she was a big shot), had visions of both God and the Devil, and after her death was exhumed and placed on a throne. She hasn't decomposed. She's the patron saint of various things, including protection against temptation. She wrote a treatise about the Seven Weapons Required for Spiritual Warfare, which is probably not as metal as it sounds. 
+
+The Institute's symbol, ☌, unicode 260C, is an old astronomical symbol representing conjunction - when two celestial bodies are close together as seen from Earth.
