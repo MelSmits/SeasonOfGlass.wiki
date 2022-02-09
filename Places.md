@@ -1,3 +1,3 @@
 #Places
 
-[St. Catherine's Institute](stCatherine-s)
+[St. Catherine's Institute](st-Catherine's)
